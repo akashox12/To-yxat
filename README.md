@@ -1,0 +1,2 @@
+# To-yxat
+Birinchi toʻyxat
